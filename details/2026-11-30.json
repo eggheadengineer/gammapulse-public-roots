@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "merkle_root": "8edd6812ea5b134fae02ca528e5f31097d6eac38729f680e365adcf5b0406fa6",
+  "ledger_schema_version": "1.0.0",
+  "methodology_version": "gap_elite_data_aware_v4_stopfloor_rr15_2026_10_31",
+  "engine_version": "gap_elite_data_aware_v3",
+  "computed_at_utc": "2026-11-30T21:01:00.551221Z",
+  "signal_count": 1,
+  "promotion_count": 0,
+  "outcome_count": 1,
+  "signal_by_bucket": {
+    "WATCHLIST": 1
+  },
+  "signal_by_direction": {
+    "LONG": 1
+  },
+  "outcome_by_label": {
+    "LOSS": 1
+  },
+  "signal_leaves": [
+    "28adee1bd2838b711cb723aabcc66fd78d9c259127e2d8dc1d1f63d08244c0cd"
+  ],
+  "outcome_leaves": [
+    "83cf4a59cdfe7e22426db8be7c54275285ac60717bb98e69c2bca7a6ba499a87"
+  ]
+}
