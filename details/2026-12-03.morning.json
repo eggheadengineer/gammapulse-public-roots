@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-03T13:15:30.574872+00:00",
+ "count": 2,
+ "cutoff_et": "08:15",
+ "date": "2026-12-03",
+ "ids": [
+  "20261203-HOOD-SHORT-018574",
+  "20261203-COIN-SHORT-b414b0"
+ ],
+ "kind": "morning_list",
+ "leaves": [
+  "726348671bf31ab0186336f2689f30f29774cc96f2696bd8f896cd682698b0f4",
+  "f1dff06e9d071631dd3ad26a38ff93ea80b574e6682a74c967cb5690e3fc7341"
+ ],
+ "root": "0be87357e5a053cab23023e98480678fd3a0e154565cdcbdfb99e23e88b85adc"
+}
