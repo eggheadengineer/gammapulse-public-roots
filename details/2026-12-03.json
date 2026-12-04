@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "merkle_root": "ff3b50a5524e0d081e63aaf5a6018f738924bf9bc889f5e3bcf5a27ca673643e",
+  "ledger_schema_version": "1.0.0",
+  "methodology_version": "gap_elite_data_aware_v4_stopfloor_rr15_2026_10_31",
+  "engine_version": "gap_elite_data_aware_v3",
+  "computed_at_utc": "2026-12-03T21:01:00.567617Z",
+  "signal_count": 9,
+  "promotion_count": 2,
+  "outcome_count": 9,
+  "signal_by_bucket": {
+    "ELITE_GAP_SHORT": 4,
+    "WATCHLIST": 5
+  },
+  "signal_by_direction": {
+    "SHORT": 5,
+    "LONG": 4
+  },
+  "outcome_by_label": {
+    "FLAT": 4,
+    "LOSS": 4,
+    "MFE_BEYOND_TARGET": 1
+  },
+  "signal_leaves": [
+    "f1dff06e9d071631dd3ad26a38ff93ea80b574e6682a74c967cb5690e3fc7341",
+    "726348671bf31ab0186336f2689f30f29774cc96f2696bd8f896cd682698b0f4",
+    "175d793fa0f96919db5e56687767388b387bc052bc7e08589f3874895b4628c9",
+    "2d9ea16e9b84832e3b22861060b63a70beab8950080ad81922a94baa43807695",
+    "ee7416835eebcba23d67f34c6d0b65e8d36695cf9ae6b26bd5020713eda64edc",
+    "cd5726ca437e88d21848289c98845e25cb08dc68248a7e23a43c2bbbe035d948",
+    "66993089927fe938ec2a011583d78427da02d4c1bf93cb8d280e854b794bad27",
+    "1494c507c4cd7d4e42c489cd4504bc71ede330c21ea0265b3fe5c47293e76d01",
+    "614c9c9e21340d290fef2d67cd153ba08e820943b4180dec700c2c4a9eb4ae8d",
+    "e9921f0bf388555bce5f31325a29fd96b01292fec816711437461147b203790e",
+    "22ab0d49f5b3ce104b9d32c1411c1cdaaf0059609c87b7def93995d80af97fd1"
+  ],
+  "outcome_leaves": [
+    "a2db96f5d65f57bac281f5d08204fd112f0c916a967590bf4210ed01cda4b481",
+    "4b9efef1ce4fc9c4e80be7e9c9406e07a8bfb0c0a930454857ca9b4934347468",
+    "cc383ed7a3639d676da45eb883ab09a67096bd2410ed7ab57bc5b7a97a56d77f",
+    "c8907b6a3004c7de09dbe39d6757e5cb0fafe39e56888be5a131aab0265e6be0",
+    "ba024b602bc0c85b90c7de98dc17d534a9d530c19201d6984402c0ce14db5212",
+    "d83327b90f7f77532260c8e384a3de045d04e6b2aa8996167ac81289543e120f",
+    "27a1a8df139a6f59280d92a9ee6fa2398a3ff1b02ac345f0954ad0de915f212c",
+    "105ea895dfab98d08b695e9d2edbc853121cb5556b9a8260748df8c4486f8994",
+    "f3ca872683e43262ee3c2be0a9529b846ffa53a1672f1d4b70adab01c75e7cb6"
+  ]
+}
