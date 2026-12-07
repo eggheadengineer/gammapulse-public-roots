@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-07T13:15:30.612525+00:00",
+ "count": 2,
+ "cutoff_et": "08:15",
+ "date": "2026-12-07",
+ "ids": [
+  "20261207-SNDK-SHORT-c14a59",
+  "20261207-MU-SHORT-218251"
+ ],
+ "kind": "morning_list",
+ "leaves": [
+  "5d58933f1e14ca761cb3b5380d18a1d9125254cbb4103a67b0737850fc7aa83a",
+  "f90e5561b92fc2aa78680d1b5446a967aa519a59b87cc14bb15d961e1e9f5cb5"
+ ],
+ "root": "d29168196ccafdac8e213d43d070783aca2e8010dc682e50fe285e0ed24d4013"
+}
