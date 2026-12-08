@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-07T14:46:00.726803+00:00",
+ "count": 2,
+ "date": "2026-12-07",
+ "ids": [
+  "20261207-MRVL-SHORT-96a887",
+  "20261207-NVDA-SHORT-68e10b"
+ ],
+ "kind": "opening_list",
+ "leaves": [
+  "ab71db891c4725ae07ad6c2c13e9e83b7b2308c13bc162075bfb6fbeedd9bfd1",
+  "b9ca2b9242e5be89158245639ed4133d2df8dde575c103496fc88621d87c60a6"
+ ],
+ "root": "00342561809a1bd388e1da6df99f5761e387e28a41ee5bda853f8f2e67e92f88",
+ "window_et": "09:30-09:45"
+}
