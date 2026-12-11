@@ -1,0 +1,14 @@
+{
+ "computed_utc": "2026-12-11T13:15:30.356503+00:00",
+ "count": 1,
+ "cutoff_et": "08:15",
+ "date": "2026-12-11",
+ "ids": [
+  "20261211-DELL-SHORT-f3fec2"
+ ],
+ "kind": "morning_list",
+ "leaves": [
+  "8f098864f8791a1e0bb857c80076176a051b818c82ff929de02569255cb711d3"
+ ],
+ "root": "8f098864f8791a1e0bb857c80076176a051b818c82ff929de02569255cb711d3"
+}
