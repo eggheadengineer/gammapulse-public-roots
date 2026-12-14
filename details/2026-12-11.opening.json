@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-11T14:46:00.892544+00:00",
+ "count": 2,
+ "date": "2026-12-11",
+ "ids": [
+  "20261211-CCL-LONG-176834",
+  "20261211-META-LONG-661e00"
+ ],
+ "kind": "opening_list",
+ "leaves": [
+  "004cb4dd0f7d9fd9b3953b4cfa74a4bf3038cd1c1f25c00096c946d45fd885db",
+  "1981f45f479ecb8497b6c1c6fc0f54a448844600b38d16c90ea90eebe83a8e65"
+ ],
+ "root": "bc589d5985f7dcfe5e6f566944bf6db87f481647cc2948e05e149b82f7597e48",
+ "window_et": "09:30-09:45"
+}
