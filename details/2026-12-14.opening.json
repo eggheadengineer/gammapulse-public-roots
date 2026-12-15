@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-14T14:46:00.545589+00:00",
+ "count": 2,
+ "date": "2026-12-14",
+ "ids": [
+  "20261214-BMY-SHORT-cd7bdd",
+  "20261214-AMC-LONG-4adcc7"
+ ],
+ "kind": "opening_list",
+ "leaves": [
+  "621d8f94a9e6bb358d96826c54e832b64a30580f5a8671b203a41ebcca21e2a1",
+  "74ff7e5075e9bc25aec4140d5babea28a47fe8733b737d53faad19d8fdc09f0e"
+ ],
+ "root": "ad836669c8007f6a3bbb73094871cb147363d85134c505016270efd39fda70a7",
+ "window_et": "09:30-09:45"
+}
