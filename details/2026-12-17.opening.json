@@ -1,0 +1,14 @@
+{
+ "computed_utc": "2026-12-17T14:46:00.467254+00:00",
+ "count": 1,
+ "date": "2026-12-17",
+ "ids": [
+  "20261217-AVGO-LONG-277d13"
+ ],
+ "kind": "opening_list",
+ "leaves": [
+  "090c48063aab503f2781cfed04d0881f060dcdd9b1b1c950ad39ee2b67decbd0"
+ ],
+ "root": "090c48063aab503f2781cfed04d0881f060dcdd9b1b1c950ad39ee2b67decbd0",
+ "window_et": "09:30-09:45"
+}
