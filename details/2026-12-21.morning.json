@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-21T13:15:30.608393+00:00",
+ "count": 2,
+ "cutoff_et": "08:15",
+ "date": "2026-12-21",
+ "ids": [
+  "20261221-META-LONG-d66340",
+  "20261221-NVDA-LONG-80cf75"
+ ],
+ "kind": "morning_list",
+ "leaves": [
+  "68af22e6004a3b244921e49ad01df8998da482d7d4246e03c9d9e57f9e94dbb9",
+  "e124693972951ea435f482752971ce171be0a194d67fc4e6d97cb9aa6984b64e"
+ ],
+ "root": "f570a2d58b4db66f3913dedc1f4db54a498e0229b31b961e8d6a6c6239784076"
+}
