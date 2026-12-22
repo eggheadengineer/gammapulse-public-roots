@@ -1,0 +1,14 @@
+{
+ "computed_utc": "2026-12-22T13:15:31.400177+00:00",
+ "count": 1,
+ "cutoff_et": "08:15",
+ "date": "2026-12-22",
+ "ids": [
+  "20261222-SNDK-SHORT-310ace"
+ ],
+ "kind": "morning_list",
+ "leaves": [
+  "060cb21cc065d09d10df433b9bf7a983800721f5e02c6e053c0298dc1b2966ad"
+ ],
+ "root": "060cb21cc065d09d10df433b9bf7a983800721f5e02c6e053c0298dc1b2966ad"
+}

@@ -1,0 +1,16 @@
+{
+ "computed_utc": "2026-12-21T14:46:01.346231+00:00",
+ "count": 2,
+ "date": "2026-12-21",
+ "ids": [
+  "20261221-RKLB-LONG-2d409c",
+  "20261221-XPEV-LONG-9d071d"
+ ],
+ "kind": "opening_list",
+ "leaves": [
+  "01504388162835e5bfab6b31f3da6c931e21e6549708150e9b79f91d7382d46a",
+  "4a62bd734384fa9abc154f3cb0774c99ca758798f36e507818d008a563e2d38d"
+ ],
+ "root": "6ba73ec5254a934cd520776eb1fa9d5bbe7ca5afa1d825a22514cf12fc7d6a4f",
+ "window_et": "09:30-09:45"
+}
